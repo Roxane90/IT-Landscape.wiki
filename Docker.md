@@ -1,8 +1,12 @@
+1. Inleiding tot Docker
+2. Installatie 
+3. Basiscommando's
+4. Dockerfile
+5. Docker Compose
+
 # 1. Inleiding tot Docker
 
-Duidelijke en beknopte uitleg over wat Docker is en waarom het gebruikt wordt. Welke problemen lost het op en hoe?
-
-**Wat is Docker?**
+## Wat is Docker?
 
 Docker is een platform dat gebruikt wordt door ontwikkelaars en systeembeheerders om _containers_ te bouwen, uit te voeren en beheren. 
 
@@ -16,14 +20,17 @@ Een Docker container bevat alles om een applicatie te laten draaien: code, bibli
 
 Docker containers zijn dus ideaal voor softwareontwikkeling, omdat het toelaat flexibel en snel te werken.
 
-Dankzij Docker kan je de delay tussen het schrijven van code en het runnen ervan in productie significant verminderen. 
 
+## Historische context
 
-**Historische context**
+dotCloud heeft Docker opgestart in 2013. Ze heetten oorspronkelijk Platform as a Service (PaaS), maar waren niet erg succesvol en besloten uiteindelijk een aantal van hun diensten te schrappen en alles in te zetten op de tool die ze ontwikkeld hadden, het huidige Docker. Let wel: containers werden niet uitgevonden door dotCloud. Er werd al sinds het nieuwe millenium gesleuteld rond het idee van containers.
 
-dotCloud heeft Docker opgestart in 2013. Ze heetten oorspronkelijk Platform as a Service, of PaaS, maar waren niet erg succesvol en besloten uiteindelijk een aantal van hun diensten te schrappen en al hun eieren te plaatsen in het mandje van de tool die ze ontwikkeld hadden, het huidige Docker.
+Voordat er containers werden gebruikt, moest je verschillende stappen doorlopen om een applicatie publiek te stellen:
+* een server kopen,
+* alle noodzakelijk applicaties en 
 
-Containers werden niet uitgevonden door dotCloud. Als concept werd hier al meer dan tien jaar aan gewerkt, door verschillende partijen, waaronder bijvoorbeeld Linux Foundation en Google.
+ Containers sleutelen, door verschillende partijen, waaronder bijvoorbeeld Linux Foundation en Google.
+
 
 Quote: Docker werd aanvankelijk als een hype bestempeld, maar het heeft zich (sinds 2013) bewezen als een gevestigde technologie. 
 
