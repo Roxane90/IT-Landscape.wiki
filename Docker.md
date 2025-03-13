@@ -24,7 +24,7 @@ Docker containers zijn dus ideaal voor softwareontwikkeling, omdat het toelaat f
 
 ## Historische context
 
-dotCloud heeft Docker opgestart in 2013. Ze heetten oorspronkelijk Platform as a Service (PaaS), maar waren niet erg succesvol en besloten uiteindelijk een aantal van hun diensten te schrappen en alles in te zetten op de tool die ze ontwikkeld hadden, het huidige Docker. Let wel: containers werden niet uitgevonden door dotCloud. Er werd al sinds het nieuwe millenium gesleuteld rond het idee van containers.
+dotCloud heeft Docker opgestart in 2013. Ze heetten oorspronkelijk Platform as a Service (PaaS), maar waren niet erg succesvol en besloten uiteindelijk een aantal van hun diensten te schrappen en alles in te zetten op een tool die ze ontwikkeld hadden: het huidige _Docker_. Let wel: containers werden niet uitgevonden door dotCloud. Er werd al sinds het nieuwe millenium gesleuteld rond het idee van containers.
 
 Voordat er containers werden gebruikt, moest je verschillende stappen doorlopen om een applicatie publiek te stellen:
 * een server kopen,
