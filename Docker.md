@@ -24,22 +24,62 @@ Docker containers zijn dus ideaal voor softwareontwikkeling, omdat het toelaat f
 
 ## Historische context
 
-dotCloud heeft Docker opgestart in 2013. Ze heetten oorspronkelijk Platform as a Service (PaaS), maar waren niet erg succesvol en besloten uiteindelijk een aantal van hun diensten te schrappen en alles in te zetten op een tool die ze ontwikkeld hadden: het huidige _Docker_. Let wel: containers werden niet uitgevonden door dotCloud. Verschillende partijen waren al aan het werken rond containers sinds het nieuwe millenium. Om helemaal te begrijpen waarom deze een grote vooruitgang zijn, is het handig om te kijken naar hoe het hiervoor was.
+DotCloud heeft Docker gelanceerd in 2013. Ze heetten oorspronkelijk Platform as a Service (PaaS). Ze waren echter niet erg succesvol en besloten uiteindelijk zich te heroriënteren op basis van een tool die ze ontwikkeld hadden: het huidige _Docker_. Ze namen de naam Docker Inc aan. Let wel: containers werden niet uitgevonden door dotCloud/Docker Inc. Containers als concept bestonden al veel langer. Reeds in de vroege jaren 2000 werkten bedrijven zoals Google en de Linux Foundation rond containers. Docker Inc maakte containers echter toegankelijker en gebruiksvriendelijker, door het definiëren van een standaard en het aanbieden van een uniforme interface. In 2013 werd Docker door critici nog bestempeld als een hype, maar intussen heeft het haar plaats verworven als standaardtool binnen softwareontwikkeling en DevOps. Grote bedrijven zoals Google, Microsoft en Amazon ondersteunen Docker en hebben het geïntegreerd in hun cloudplatformen.
 
-Voordat er containers werden gebruikt, moest je verschillende stappen doorlopen om een applicatie publiek te stellen:
-* een server kopen,
-* alle noodzakelijk applicaties en 
+Om helemaal te begrijpen wat de toegevoegde waarde is van containers, is het handig om te kijken naar hoe het hiervoor was.
 
- Containers sleutelen, door verschillende partijen, waaronder bijvoorbeeld Linux Foundation en Google.
+Voordat er containers werden gebruikt, moesten ontwikkelaars en beheerders verschillende stappen doorlopen om een applicatie publiek te stellen:
+* een fysieke server kopen of een virtuele machine (VM) opzetten,
+* het juiste besturingssysteem installeren en configureren,
+* alle dependencies en softwarecomponenten handmatig installeren en
+* het deployment-proces handmatig beheren en updaten.
 
 
-Quote: Docker werd aanvankelijk als een hype bestempeld, maar het heeft zich (sinds 2013) bewezen als een gevestigde technologie. 
-
-Historische context en huidige toepassingen
+Dit proces was traag, gevoelig voor fouten en moeilijk om op te schalen en uit te breiden. Containers plaatsen applicaties samen met hun afhankelijkheden in een geïsoleerde omgeving die je gemakkelijk op verschillende besturingssystemen kan repliceren en beheren. Wat betekent dit in de praktijk? Door de flexibiliteit en schaalbaarheid van containers kunnen ontwikkelaars snel applicaties bouwen, testen en uitrollen in diverse omgevingen zonder compatibiliteitsproblemen.
 
 Tekst bevat de nodige afbeeldingen: Logo's, Schema's/diagrammen, video's, verklarende afbeeldingen, ... .
 
 # 2. Installatie van Docker
+
+Docker beginnen gebruiken is eenvoudig en gratis. Je moet eerst en vooral Docker Desktop downloaden en installeren. 
+1. Surf naar https://docs.docker.com/desktop/
+2. Scroll naar beneden tot je 'Install Docker Desktop' tegenkomt. Kies de juiste versie: Mac, Windows of Linux en volg de instructies.
+3. Controleer of de installatie correct is verlopen door Docker Desktop op te starten en het commando docker --version uit te voeren. Je zou het volgende resultaat te zien moeten krijgen:
+
+!!screenshot
+
+
 # 3. Basiscommando's in Docker
+
+!!uitleg en screenshots
+
+docker run <image> | Start een container met een specifieke image.
+docker ps | Toon actieve containers.
+docker ps -a | Toon alle containers, ook gestopte.
+docker stop <container_id> | Stop een actieve container.
+docker rm <container_id> | Verwijder een container.
+docker images | Toon de lokaal beschikbare images.
+docker rmi <image_id> | Verwijder een image.
+
 # 4. Dockerfile
+
+!!aanvullen
+
+Een Dockerfile is een scriptbestand met instructies om een Docker-image te bouwen. Voorbeeld:
+!!screenshot
+
+
+Om een image te bouwen uit deze Dockerfile gebruik je het volgende commando: _docker build -t naam-van-je-app_
+
 # 5. Docker Compose
+
+Docker Compose is een tool waarmee je meerdere containers kunt beheren met een enkel configuratiebestand (docker-compose.yml).
+
+Voorbeeld van een eenvoudige docker-compose.yml:
+!!screenshot
+
+Om de containers op te starten gebruik je het commando _docker-compose up -d_ . 
+!!uitleg detached mode
+
+Om ze te stoppen, gebruik je het commando _docker-compose down_ .
+
