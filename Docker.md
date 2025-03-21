@@ -47,15 +47,35 @@ Dit proces was zwaar, traag, gevoelig voor fouten en moeilijk om op te schalen e
 
 _Bron afbeelding: https://www.learnovita.com/ gedownload op 23/03/2025_
 
+## Toepassingen van Docker
+Docker wordt voor veel dingen gebruikt. Enkele voorbeelden zijn:
+
+* Softwareontwikkeling en testen
+Ontwikkelaars gebruiken Docker om applicaties in een geïsoleerde omgeving te bouwen en testen. Het grote voordeel is, zoals al benoemd, dat het overal hetzelfde zal werken, ongeacht het besturingssysteem van de ontwikkelaar.
+
+* Deployment en opschalen
+Bedrijven gebruiken Docker om applicaties snel en efficiënt op servers te plaatsen. De containers zijn licht om plaatsen en starten snel op. Ze kunnen bovendien eenvoudig opgeschaald worden als er op termijn (veel) meer gebruikers zijn.
+
+* Microservices
+Grote applicaties worden soms met Docker opgesplitst in kleine onderdelen, die apart draaien in Docker-containers. Op deze manier is de applicatie flexibeler en makkelijker te onderhouden.
+
+* Cloud computing
+Docker wordt gebruikt door AWS, Google Cloud en Microsoft Azure om applicaties snel op verschillende servers te laten draaien. Dankzij Docker is de applicatie minder afhankelijk van een specifieke hardware of een bepaalde cloudprovider.
+
+* Databases
+Je kunt een database zoals MySQL of PostgreSQL in een container draaien. Zo heb je snel een werkende database, zonder dat je je eigen systeem hoeft aan te passen.
+
 # 2. Installatie van Docker
 
 Docker beginnen gebruiken is eenvoudig en gratis. Je moet eerst en vooral Docker Desktop downloaden en installeren. 
 1. Surf naar https://docs.docker.com/desktop/
-2. Scroll naar beneden tot je 'Install Docker Desktop' tegenkomt. Kies de juiste versie: Mac, Windows of Linux en volg de instructies.
-3. Controleer of de installatie correct is verlopen door Docker Desktop op te starten en het commando docker --version uit te voeren. Je zou het volgende resultaat te zien moeten krijgen:
+2. Scroll naar beneden tot je 'Install Docker Desktop' tegenkomt. 
+3. Kies de juiste versie: Mac, Windows of Linux en volg de instructies.
+4. Controleer of de installatie correct is verlopen door Docker Desktop op te starten en het commando docker --version uit te voeren in een terminal. Je zou het volgende resultaat te zien moeten krijgen:
 
-!!screenshot
+![image](https://github.com/user-attachments/assets/3fb6a3a0-5fd2-4f69-8291-a51c6bba57c2)
 
+Klaar!
 
 # 3. Basiscommando's in Docker
 
