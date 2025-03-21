@@ -44,6 +44,7 @@ Voordat er containers werden gebruikt, moesten ontwikkelaars en beheerders versc
 Dit proces was zwaar, traag, gevoelig voor fouten en moeilijk om op te schalen en uit te breiden. Containers plaatsen applicaties samen met hun afhankelijkheden in een geïsoleerde omgeving die je gemakkelijk op verschillende besturingssystemen kan repliceren en beheren. Wat betekent dit in de praktijk? Door de flexibiliteit en schaalbaarheid van containers kunnen ontwikkelaars snel applicaties bouwen, testen en uitrollen in een omgeving en het bijvoorbeeld delen met en collega in een andere omgeving, zonder compatibiliteitsproblemen. Het enige dat wel nodig is, is dat Docker ondersteund wordt. De container kan dan kant-en-klaar uitgerold worden.
 
 ![image](https://github.com/user-attachments/assets/bfd69ef7-f7f8-4579-b55e-db70a2ea1fd2)
+
 _Bron afbeelding: https://www.learnovita.com/ gedownload op 23/03/2025_
 
 # 2. Installatie van Docker
