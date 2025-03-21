@@ -24,7 +24,13 @@ Docker containers zijn dus ideaal voor softwareontwikkeling, omdat het toelaat f
 
 ## Historische context
 
-DotCloud heeft Docker gelanceerd in 2013. Ze heetten oorspronkelijk Platform as a Service (PaaS). Ze waren echter niet erg succesvol en besloten uiteindelijk zich te heroriënteren op basis van een tool die ze ontwikkeld hadden: het huidige _Docker_. Ze namen de naam Docker Inc aan. Let wel: containers werden niet uitgevonden door dotCloud/Docker Inc. Containers als concept bestonden al veel langer. Reeds in de vroege jaren 2000 werkten bedrijven zoals Google en de Linux Foundation rond containers. Docker Inc maakte containers echter toegankelijker en gebruiksvriendelijker, door het definiëren van een standaard en het aanbieden van een uniforme interface. In 2013 werd Docker door critici nog bestempeld als een hype, maar intussen heeft het haar plaats verworven als standaardtool binnen softwareontwikkeling en DevOps. Grote bedrijven zoals Google, Microsoft en Amazon ondersteunen Docker en hebben het geïntegreerd in hun cloudplatformen.
+_DotCloud_ heeft Docker gelanceerd in 2013. Ze heetten oorspronkelijk Platform as a Service (PaaS). Ze ontwikkelden het Docker project, dat zo succesvol was dat ze besloten zich uitsluitend hier nog mee bezig te houden. Ze veranderden zelfs hun naam naar _Docker Inc_. 
+
+![image](https://github.com/user-attachments/assets/5d0734c9-fe89-41e8-8305-6b4d5e175156)
+
+Let wel: containers werden niet uitgevonden door dotCloud/Docker Inc, reeds in de vroege jaren 2000 werkten bedrijven zoals Google en de Linux Foundation rond containers. Docker Inc maakte containers echter toegankelijker en gebruiksvriendelijker, door het definiëren van een standaard en het aanbieden van een uniforme interface. 
+
+In 2013 werd Docker door critici nog bestempeld als een hype, maar intussen heeft het haar plaats verworven als standaardtool binnen softwareontwikkeling. Docker wordt intussen ondersteund door grote bedrijven zoals Google, Microsoft en Amazon en is geïntegreerd in hun cloudplatformen.
 
 Om helemaal te begrijpen wat de toegevoegde waarde is van containers, is het handig om te kijken naar hoe het hiervoor was.
 
@@ -35,7 +41,7 @@ Voordat er containers werden gebruikt, moesten ontwikkelaars en beheerders versc
 * het deployment-proces handmatig beheren en updaten.
 
 
-Dit proces was traag, gevoelig voor fouten en moeilijk om op te schalen en uit te breiden. Containers plaatsen applicaties samen met hun afhankelijkheden in een geïsoleerde omgeving die je gemakkelijk op verschillende besturingssystemen kan repliceren en beheren. Wat betekent dit in de praktijk? Door de flexibiliteit en schaalbaarheid van containers kunnen ontwikkelaars snel applicaties bouwen, testen en uitrollen in diverse omgevingen zonder compatibiliteitsproblemen.
+Dit proces was traag, gevoelig voor fouten en moeilijk om op te schalen en uit te breiden. Containers plaatsen applicaties samen met hun afhankelijkheden in een geïsoleerde omgeving die je gemakkelijk op verschillende besturingssystemen kan repliceren en beheren. Wat betekent dit in de praktijk? Door de flexibiliteit en schaalbaarheid van containers kunnen ontwikkelaars snel applicaties bouwen, testen en uitrollen in een omgeving en het bijvoorbeeld delen met en collega in een andere omgeving, zonder compatibiliteitsproblemen. De container kan kant-en-klaar uitgerold worden.
 
 Tekst bevat de nodige afbeeldingen: Logo's, Schema's/diagrammen, video's, verklarende afbeeldingen, ... .
 
