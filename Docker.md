@@ -5,18 +5,22 @@
 
 Docker is een platform dat gebruikt wordt door ontwikkelaars en systeembeheerders om _containers_ te bouwen, uit te voeren en te beheren. 
 
-Een Docker container bevat alles om een applicatie te laten draaien: code, bibliotheken, configuraties en meer. Het bijzondere aan een container is dat het lichtgewicht en geïsoleerd is, wat tal van voordelen oplevert. 
+Een Docker container bevat alles om een applicatie te laten draaien: code, bibliotheken, configuratiebestanden en meer. Het bijzondere aan een container is dat het lichtgewicht en geïsoleerd is, wat tal van voordelen oplevert. 
 
 **Waarom zou je Docker gebruiken?**
 
-* platform-onafhankelijk: Docker containers werken onafhankelijk van het onderliggende besturingssysteem.
-* Compact en lichtgewicht
-* Efficiënt: de containers maken gebruik van gedeelde resources van het host-besturingssysteem. Hierdoor hebben ze veel minder overhead dan traditionele virtual machines.
+* platform-onafhankelijk: Docker containers werken onafhankelijk van het onderliggende besturingssysteem. De applicatie draait hierdoor overal op dezelfde manier, ongeacht de computer of het besturingssysteem, doordat de omgeving in de container zelf zit. 
+* Compact en lichtgewicht: ze hebben geen extra besturingssysteem nodig, in tegendeel tot virtuele machines (zie verder).
+* Efficiënt: de containers maken gebruik van gedeelde resources van het host-besturingssysteem. Hierdoor hebben ze veel minder overhead dan traditionele virtuele machines (zie verder).
+* Geautomatiseerd: Minder en simpelere beveiligingsupgrades
+* Geïsoleerd: containers zijn geïsoleerd van elkaar, wat zorgt voor betere beveiliging.
 
 Docker containers zijn dus ideaal voor softwareontwikkeling, omdat het toelaat flexibel en snel te werken.
 
 
 ## Historische context
+
+### Het ontstaan van Docker
 
 _DotCloud_ heeft Docker gelanceerd in 2013. Ze heetten oorspronkelijk Platform as a Service (PaaS). Ze ontwikkelden het Docker project, dat zo succesvol was dat ze besloten zich uitsluitend hier nog mee bezig te houden. Ze veranderden zelfs hun naam naar _Docker Inc_. 
 
@@ -28,12 +32,16 @@ In 2013 werd Docker door critici nog bestempeld als een hype, maar intussen heef
 
 Om helemaal te begrijpen wat de toegevoegde waarde is van containers, is het handig om te kijken naar hoe het hiervoor was.
 
-Voordat er containers werden gebruikt, moesten ontwikkelaars en beheerders verschillende stappen doorlopen om een applicatie publiek te stellen:
+### Virtuele Machines
+
+
+### Kiezen voor Docker of een Virtuele Machine
+
+Voordat er containers werden gebruikt, moesten ontwikkelaars en beheerders dus verschillende stappen doorlopen om een applicatie publiek te stellen:
 * een fysieke server kopen of een virtuele machine (VM) opzetten,
 * het juiste besturingssysteem installeren en configureren,
 * alle dependencies en softwarecomponenten handmatig installeren en
 * het deployment-proces handmatig beheren en updaten.
-
 
 Dit proces was zwaar, traag, gevoelig voor fouten en moeilijk om op te schalen en uit te breiden. Containers plaatsen applicaties samen met hun afhankelijkheden in een geïsoleerde omgeving die je gemakkelijk op verschillende besturingssystemen kan repliceren en beheren. Wat betekent dit in de praktijk? Door de flexibiliteit en schaalbaarheid van containers kunnen ontwikkelaars snel applicaties bouwen, testen en uitrollen in een omgeving en het bijvoorbeeld delen met en collega in een andere omgeving, zonder compatibiliteitsproblemen. Het enige dat wel nodig is, is dat Docker ondersteund wordt. De container kan dan kant-en-klaar uitgerold worden.
 
