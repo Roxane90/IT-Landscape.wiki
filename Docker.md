@@ -10,10 +10,12 @@ Een Docker container bevat alles om een applicatie te laten draaien: code, bibli
 **Waarom zou je Docker gebruiken?**
 
 * platform-onafhankelijk: Docker containers werken onafhankelijk van het onderliggende besturingssysteem. De applicatie draait hierdoor overal op dezelfde manier, ongeacht de computer of het besturingssysteem, doordat de omgeving in de container zelf zit. 
-* Compact en lichtgewicht: ze hebben geen extra besturingssysteem nodig, in tegendeel tot virtuele machines (zie verder).
+* Compact en lichtgewicht: ze hebben geen extra besturingssysteem nodig, in tegendeel tot virtuele machines (zie verder). Ze hebben ook een kleiner opslagformaat.
 * Efficiënt: de containers maken gebruik van gedeelde resources van het host-besturingssysteem. Hierdoor hebben ze veel minder overhead dan traditionele virtuele machines (zie verder).
-* Geautomatiseerd: Minder en simpelere beveiligingsupgrades
+* Geautomatiseerd: Minder en simpelere beveiligingsupgrades.
 * Geïsoleerd: containers zijn geïsoleerd van elkaar, wat zorgt voor betere beveiliging.
+* Minder IT-beheer nodig
+* Minder code nodig voor verplaatsing en migratie.
 
 Docker containers zijn dus ideaal voor softwareontwikkeling, omdat het toelaat flexibel en snel te werken.
 
@@ -33,6 +35,17 @@ In 2013 werd Docker door critici nog bestempeld als een hype, maar intussen heef
 Om helemaal te begrijpen wat de toegevoegde waarde is van containers, is het handig om te kijken naar hoe het hiervoor was.
 
 ### Virtuele Machines
+Een Virtuele Machine (VM) wordt gebruikt om taken uit te voeren die risicovol kunnen zijn op een fysieke computer. Omdat een VM geïsoleerd is van de rest van het systeem, kan software binnen de VM geen schade toebrengen aan de hostcomputer. Daarom worden VM's vaak gebruikt voor het testen van nieuwe besturingssystemen of voor het openen van mogelijk schadelijke bestanden.
+
+Een VM is in feite een softwarematige computer die binnen een fysieke computer draait. Een hostcomputer kan meerdere VM's tegelijkertijd uitvoeren. Elke VM heeft zijn eigen virtuele hardware, zoals CPU's, geheugen, netwerkinterfaces en harde schijven.
+
+Soorten Virtuele Machines:
+
+Systeem-VM: Hiermee kunnen meerdere VM’s op een fysiek systeem draaien, elk met een eigen besturingssysteem. Een hypervisor beheert deze virtualisatie.
+
+Proces-VM: Zorgt voor een platformonafhankelijke omgeving waarin programma’s overal hetzelfde werken, ongeacht de onderliggende hardware en het besturingssysteem.
+
+Hoewel VM's nuttig zijn, hebben ze ook nadelen. Ze nemen veel systeembronnen in beslag en hebben een langere opstarttijd. Containertechnologie, zoals Docker, biedt een efficiënter alternatief.
 
 
 ### Kiezen voor Docker of een Virtuele Machine
