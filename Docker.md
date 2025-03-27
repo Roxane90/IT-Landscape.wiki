@@ -1,9 +1,3 @@
-**Inhoudstafel**
-1. Inleiding tot Docker
-2. Installatie 
-3. Basiscommando's
-4. Dockerfile
-5. Docker Compose
 
 # 1. Inleiding tot Docker
 
