@@ -2,7 +2,7 @@
 
 ## Waarom koos ik Joomla?
 
-Ik koos Joomla, omdat ik op deze manier een nieuwe Content Management Systeem (hierna CMS) kan leren kennen. Wordpress gebruikte ik al (op amateuristische wijze) op het werk en Drupal leerde ik vorig jaar kennen bij het vak Content Management Systemen.
+Ik koos Joomla om een nieuw Content Management Systeem (hierna CMS) te leren kennen. Wordpress gebruikte ik al, als amateur, op het werk en Drupal leerde ik vorig jaar kennen bij het vak Content Management Systemen.
 
 ## Wat is Joomla?
 
