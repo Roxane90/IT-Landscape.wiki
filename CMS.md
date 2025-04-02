@@ -6,9 +6,10 @@ Ik koos Joomla, omdat ik op deze manier een nieuwe Content Management Systeem (h
 
 ## Wat is Joomla?
 
-![Logo Joomla]("C:\Users\roxan\Documents\Graduaat\01_IT_Landscape\Opdrachten\Joomla logo.png")
+![image](https://github.com/user-attachments/assets/4e434fef-babe-4cc7-98e7-b973cfca99c2)
+Bron: https://docs.joomla.org/Joomla:Brand_Identity_Elements/Official_Logo op 02/04/2025
 
-Joomla is een open-source CMS dat je zonder diepgaande programmeerkennis kunt gebruiken, dankzij de grafische interface om pagina’s te bewerken en beheren. Het wordt gebruikt voor meer dan 2 miljoen websites, waaronder: 
+Joomla is een open-source CMS dat je met weinig programmeerkennis kunt gebruiken, dankzij de gebruiksvriendelijke grafische interface. Het wordt gebruikt voor meer dan 2 miljoen websites, waaronder: 
 * Bepaalde afdelingen van Harvard University
 * Lipton Ice Tea
 * Interne systemen van Ikea 
@@ -16,27 +17,23 @@ Joomla is een open-source CMS dat je zonder diepgaande programmeerkennis kunt ge
 
 ## Wat is het verschil met Wordpress en Drupal?
 
-De drie grote spelers in CMS zijn Joomla, Wordpress en Drupal. Afhankelijk van je programmerkennis en de noden van je website, kan het ene gepaster zijn dan het andere. 
+De drie grote spelers in CMS zijn Joomla, Wordpress en Drupal. Welke je het beste kiest is afhankelijk van je programmeerkennis en de noden van je website.
 
-1. Wordpress: deze is het meest eenvoudige in gebruik. Dit is geschikt voor beginners, zoals bloggers en kleine bedrijven.
-2. Joomla: dit is iets moeilijker en is aan te raden voor iets verder gevorderde beginners.
-3. Drupal: voor het gebruik van Drupal heb je geavanceerdere voorkennis nodig, hier kan je dan ook complexe websites mee bouwen.
-
-Met andere woorden: Wordpress helpt je snel en eenvoudig een website op te starten, maar het is niet erg flexibel. Er zijn veel gratis templates en plugins beschikbaar om je op weg te helpen. Joomla biedt meer controle dan WordPress, maar je hoeft er geen programmeur voor te zijn. Voor maatwerk kies je best Drupal. Om hier ten volle gebruik van te maken, heb je ervaring met programmeren nodig. 
+Wordpress helpt je snel en eenvoudig een website op te starten, maar het is niet erg flexibel. Er zijn veel gratis templates en plugins beschikbaar om je op weg te helpen. Joomla biedt meer controle dan WordPress, maar je hoeft er geen programmeur voor te zijn. Voor meer gevorderd maatwerk kies je best Drupal. Om hier ten volle gebruik van te maken, heb je meer geavanceerde ervaring met programmeren nodig. 
 
 ## Editor
 
-Standaard wordt met de TinyMCE-editor gewerkt, hiermee kan je eenvoudig tekst en afbeeldingen toevoegen. Wil je meer controle en opties, dan kan je andere editors installeren, zoals JCE. Hiermee kan je bijvoorbeeld makkelijker afbeeldingen toevoegen, heb je meer opmaakmogelijkheden en snellere toegang tot bestandsbeheer. JCE kan je gratis installeren via de extensiebeheerder.
+Standaard wordt met de TinyMCE-editor gewerkt, hiermee kan je eenvoudig tekst en afbeeldingen toevoegen. Wil je meer controle en opties, dan kan je andere editors installeren via een _plugin_ (zie verder), zoals JCE. Met JCE kan je bijvoorbeeld makkelijker afbeeldingen toevoegen, heb je meer opmaakmogelijkheden en snellere toegang tot bestandsbeheer.
 
 ## Programmeertaal
-Joomla is gebouwd met PHP en maakt gebruik van een MySQL-database om gegevens op te slaan. Je hoeft geen PHP te kennen om Joomla te gebruiken. Echter, als je geavanceerde aanpassingen wilt doen, dan is kennis van PHP, HTML, CSS en MySQL een voordeel.
+Joomla is gebouwd met PHP en maakt gebruik van een MySQL-database om gegevens op te slaan. Je hoeft geen PHP te kennen om Joomla te gebruiken. Echter, als je meer dan eenvoudige aanpassingen wilt maken is kennis van PHP, HTML, CSS en MySQL een voordeel.
 
 ## Structuur
 Joomla volgt het Model-View-Controller (MVC)-patroon. Dit is een manier om software te organiseren en gestructureerd te houden:
 
-* Model – Bevat de data en logica van de applicatie
-* View – Bepaalt hoe de informatie wordt weergegeven aan de gebruiker
-* Controller – Verwerkt de input van de gebruiker en verbindt het model en de view
+* **Model** – Bevat de data en logica van de applicatie
+* **View** – Bepaalt hoe de informatie wordt weergegeven aan de gebruiker
+* **Controller** – Verwerkt de input van de gebruiker en verbindt het model en de view
 
 Dankzij dit systeem kunnen ontwikkelaars eenvoudig uitbreidingen en aanpassingen maken zonder de kerncode van Joomla aan te passen.
 
@@ -45,7 +42,6 @@ Met componenten voeg je grote functies toe aan je website. Enkele veelgebruikte 
 
 * **Com_content** (een hele belangrijke) voor het aanmaken en beheren van artikelen en pagina’s.
 * **JoomGallery** voor het organiseren en weergeven van afbeeldingen.
-* **Kunena** om een forum toe te voegen en te beheren.
 * **VirtueMart** voor e-commerce websites.
 
 ## Modules
@@ -53,13 +49,10 @@ Modules zijn kleine blokken die je op verschillende plekken op je website kunt t
 * **Mod_menu** voor menu’s.
 * **Mod_breadcrumbs** als hulp bij navigatie. 
 * **Mod_latestnews** om de meest recente berichten weer te geven.
-* **Mod_login** voor een inlogformulier.
-* **Mod_custom** om wijzigingen aan te brengen met HTML of tekst. 
 
 ## Plugins
 Plugins zijn dan weer uitbreidingen die een bepaalde functionaliteit toevoegen die nog niet/anders beschikbaar is in het basispakket. Bijvoorbeeld:
 
-* **JCE Editor** voor extra editor functies.
 * **Akeeba Backup** voor het back-uppen van je website.
 * **ReCaptcha ** om toe te voegen aan een formulier om spam tegen te houden.
 * **SH404SEF** voor SEO of _Search Engine Optimalisation_.
