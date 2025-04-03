@@ -125,11 +125,15 @@ docker run -d --name joomla -p 80:80 -v joomla-data:/var/www/html --network joom
 
 Ga naar [http://SERVER:PORT], waar SERVER het IP adres of domein is van de host server en PORT de externe port die je eerder toewees, bijvoorbeeld 80. Dit kan er bijvoorbeeld uitzien als http://localhost:80.
 
-Nu komt de web-based installer, waarmee je de installatie kan afronden. 
+Nu komt de web-based installer, waarmee je de installatie kan afronden. Je kiest de naam van je website, je gebruikersnaam, je wachtwoord, enzoverder.
 
 ![image](https://github.com/user-attachments/assets/7a0375b7-8c7f-4c10-8523-18799ef810af)
 
+![image](https://github.com/user-attachments/assets/1c0222af-4944-4ae3-ae21-61b4920d691b)
 
+![image](https://github.com/user-attachments/assets/cb18bc48-ba76-4700-be4a-bb2ad34131c1)
+
+![image](https://github.com/user-attachments/assets/d6d4fb4a-28b5-48fc-a839-dde229eed050)
 
 
 6.	Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
