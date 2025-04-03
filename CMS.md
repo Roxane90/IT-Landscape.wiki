@@ -78,6 +78,8 @@ Om van start te gaan heb je
 
 sudo usermod -aG docker $USER
 
+![image](https://github.com/user-attachments/assets/a126506c-026d-4641-a4f1-45a3c87be955)
+
 2. Breng je systeem op de hoogte van de nieuwe groep met 
 
 newgrp docker
@@ -86,18 +88,28 @@ newgrp docker
 
 docker network create joomla-network
 
+![image](https://github.com/user-attachments/assets/61287095-0c56-4612-8cdd-ff3194c107e8)
+
+
 4. Haal de Joomla en MySQL images binnen met 
 
 docker pull mysql:5.7
 docker pull joomla
 
+![image](https://github.com/user-attachments/assets/cc555dd5-f4b5-42b0-b81a-ad495ad13abf)
+
 5. Maak een volume voor de database
 
 docker volume create mysql-data
 
-6. Deploy de database (vervang PWORD door je wachtwoord)
+![image](https://github.com/user-attachments/assets/47e5d531-983c-425c-a5b3-c084429f915f)
 
-docker run -d --name joomladb  -v mysql-data:/var/lib/mysql --network joomla-network -e "MYSQL_ROOT_PASSWORD=PWORD" -e MYSQL_USER=joomla -e "MYSQL_PASSWORD=PWORD" -e "MYSQL_DATABASE=joomla" mysql:5.7
+
+6. Deploy de database (vervang password door je wachtwoord)
+
+docker run -d --name joomladb  -v mysql-data:/var/lib/mysql --network joomla-network -e "MYSQL_ROOT_PASSWORD=password" -e MYSQL_USER=joomla -e "MYSQL_PASSWORD=password" -e "MYSQL_DATABASE=joomla" mysql:5.7
+
+![image](https://github.com/user-attachments/assets/42f21787-9b90-4ff6-8eab-c86bf2717357)
 
 7. Creëer een volume voor de Joomla data
 
