@@ -114,19 +114,24 @@ docker run -d --name joomladb  -v mysql-data:/var/lib/mysql --network joomla-net
 7. Creëer een volume voor de Joomla data
 
 docker volume create joomla-data
+![image](https://github.com/user-attachments/assets/42807da7-be54-4756-9729-d1442882a32e)
 
-8. Deploy Joomla (vervang PWORD door jouw wachtwoord)
 
-docker run -d --name joomla -p 80:80 -v joomla-data:/var/www/html --network joomla-network -e JOOMLA_DB_HOST=joomladb -e JOOMLA_DB_USER=joomla -e JOOMLA_DB_PASSWORD=PWORD joomla
+8. Deploy Joomla (vervang password door jouw wachtwoord)
+
+docker run -d --name joomla -p 80:80 -v joomla-data:/var/www/html --network joomla-network -e JOOMLA_DB_HOST=joomladb -e JOOMLA_DB_USER=joomla -e JOOMLA_DB_PASSWORD=password joomla
 
 9. Vervolledig in de browser
 
-Ga naar [http://SERVER:PORT], waar SERVER het IP adres of domein is van de host server en PORT de externe port die je eerder toewees, bijvoorbeeld 80. Nu komt de web-based installer, waarmee je de installatie kan afronden. 
+Ga naar [http://SERVER:PORT], waar SERVER het IP adres of domein is van de host server en PORT de externe port die je eerder toewees, bijvoorbeeld 80. Dit kan er bijvoorbeeld uitzien als http://localhost:80.
+
+Nu komt de web-based installer, waarmee je de installatie kan afronden. 
+
+![image](https://github.com/user-attachments/assets/7a0375b7-8c7f-4c10-8523-18799ef810af)
 
 
 
-4.	Opstart-instructies (met eigen screenshots):
-5.	Stapsgewijze instructies voor het opstarten van jouw gekozen CMS via Docker.
+
 6.	Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
 7.	 Jouw cv pagina:
 8.	Beschrijf welke stappen je ondernomen hebt om jouw cv pagina te maken.
