@@ -135,6 +135,12 @@ Nu komt de web-based installer, waarmee je de installatie kan afronden. Je kiest
 
 ![image](https://github.com/user-attachments/assets/d6d4fb4a-28b5-48fc-a839-dde229eed050)
 
+ANDERE MANIER: met Docker Compose
+https://hub.docker.com/_/joomla
+
+
+
+
 
 6.	Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
 7.	 Jouw cv pagina:
