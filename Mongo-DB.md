@@ -2,7 +2,21 @@
 
 ## 1. Wat is een Mongo Database?
 
-## 2. Een Mongo Database opzetten met Docker Compose
+Er zijn twee soorten databases. Enerzijds zijn er traditionele _SQL databases_, zoals MySQL of PostgreSQL. Hiernaast zijn er __NoSQL databases, zoals MongoDB.
+
+SQL databases slaan gegevens op in tabellen. MongoDB gebruikt collecties. SQL databases gebruiken rijen, waar MongoDB documenten gebruikt. 
+
+Ieder document wordt opgeslaan in het formaat BSON (binary JSON), dat eruitziet zoals JSON.
+
+## 2. Waarvoor gebruik je een MongoDB?
+
+Verschillende soorten databases zijn gepast voor verschillende situaties en noden. Een MongoDB is aan te raden wanneer er flexibel omgesprongen moet worden met data, en/of deze mogelijk opgeschaald zal worden. Bovendien kan het nodig zijn dat de database compatibel is met verschillende programmeertalen.
+
+* MongoDB is flexibel. Het laat je alle velden die je wilt toevoegen in documenten. Je hoeft niet op voorhand een schema vast te leggen.
+* MongoDB is makkelijk op te schalen. Het is ontworpen voor grote datasets en hoge toegankelijkheid.
+* MongoDB is makkelijk om mee te werken voor ontwikkelaars: doordat de data wordt opgeslagen in een formaat dat eruitziet als JSON, kan ermee gewerkt worden met de meeste programmeertalen.
+
+## 3. Een Mongo Database opzetten met Docker Compose
 
 ### Stap 1: Docker installatie
 Om te beginnen heb je Docker nodig. Dit kan je hier gratis afhalen en installeren: https://www.docker.com/products/docker-desktop . Je hebt ook Docker Compose nodig, dat is inbegrepen bij Docker Desktop.
