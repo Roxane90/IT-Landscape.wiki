@@ -70,9 +70,13 @@ Bron: https://www.joomlart.com/joomla/templates/ja-purity-iv op 02/04/2025
 
 # Opstartinstructies met Docker
 
+Er zijn twee manieren om een Joomla website te starten met Docker: met of zonder Docker Compose. Met Docker Compose gaat het gemakkelijker, maar ik overloop hier beide opties.
+
+## Opstartinstructies Docker zonder Docker Compose
+
 Om van start te gaan heb je 
 * een lopende instantie van Ubuntu Server
-* en Docker nodig. 
+* en Docker Desktop nodig. 
 
 1. Voeg je gebruiker toe aan de docker groep met het volgende commando in Ubuntu 
 
@@ -135,11 +139,40 @@ Nu komt de web-based installer, waarmee je de installatie kan afronden. Je kiest
 
 ![image](https://github.com/user-attachments/assets/d6d4fb4a-28b5-48fc-a839-dde229eed050)
 
-ANDERE MANIER: met Docker Compose
-https://hub.docker.com/_/joomla
+
+## Opstartinstructies Docker met Docker Compose
+
+Deze manier zou ik aanraden: je kan hierbij een heleboel stappen overslaan.
+
+Om van start te gaan heb je 
+* Docker
+* en Docker Compose nodig. 
+
+1. Ga naar hub.docker.com/_joomla en scroll naar beneden naar 'via docker compose'. Kopieer de code die daar staat voor de compose.yaml file voor joomla
+![image](https://github.com/user-attachments/assets/1504b342-15f0-4e63-9cee-adab2610d8bf)
+
+2. Ga in je verkenner naar de map waar je de website wilt aanmaken. Open hier de terminal en geef het commando 'code .' in. Hiermee open je de juiste map in Visual Studio Code.
+![image](https://github.com/user-attachments/assets/1ca756a2-ca6e-4cb9-8aa6-ee06d23094d5)
+
+3. Maak een bestand 'compose.yaml' aan en kopieer de code.
+![image](https://github.com/user-attachments/assets/c9c0b6c3-7fa8-4fc0-8caa-a612dcdd595f)
+
+4. In de terminal zet je nu het commando 'docker compose up --detach'. 
+![image](https://github.com/user-attachments/assets/232e67d9-ed6d-45ae-a699-af4c55609c1b)
+
+5. Surf naar localhost:8080 om je website te zien.
+![image](https://github.com/user-attachments/assets/9e6af8ce-3d94-4900-9f41-b2efb66998dc)
+
+6. Surf naar localhost:8080/administrator om je in te loggen als beheerder.
+![image](https://github.com/user-attachments/assets/a1a3e890-ebe8-427f-a89a-751b302f4199)
+![image](https://github.com/user-attachments/assets/0c5adaac-9769-43f4-8f45-06a5b429337f)
 
 
+ De administrator username en admin password vind je in het compose.yaml bestand. Dat is standaard joomla en joomla@secured. Verander dit eens je ingelogd bent.
+![image](https://github.com/user-attachments/assets/2d084872-6d53-452e-8b5d-bfbb5457d6dd)
 
+Nu kan je beginnen bouwen!
+![image](https://github.com/user-attachments/assets/a08409f9-1b04-4804-a265-5e6a3a7039f7)
 
 
 6.	Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
