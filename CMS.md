@@ -23,7 +23,7 @@ Wordpress helpt je snel en eenvoudig een website op te starten, maar het is niet
 
 ## Editor
 
-Standaard wordt met de TinyMCE-editor gewerkt, hiermee kan je eenvoudig tekst en afbeeldingen toevoegen. Wil je meer controle en opties, dan kan je andere editors installeren via een _plugin_ (zie verder), zoals JCE. Met JCE kan je bijvoorbeeld makkelijker afbeeldingen toevoegen, heb je meer opmaakmogelijkheden en snellere toegang tot bestandsbeheer.
+Standaard wordt op Jooma-websites met de TinyMCE-editor gewerkt, hiermee kan je eenvoudig tekst en afbeeldingen toevoegen. Wil je meer controle en opties, dan kan je andere editors installeren via een _plugin_ (zie verder), zoals JCE. Met JCE kan je bijvoorbeeld makkelijker afbeeldingen toevoegen, heb je meer opmaakmogelijkheden en snellere toegang tot bestandsbeheer.
 
 ## Programmeertaal
 Joomla is gebouwd met PHP en maakt gebruik van een MySQL-database om gegevens op te slaan. Je hoeft geen PHP te kennen om Joomla te gebruiken. Echter, als je meer dan eenvoudige aanpassingen wilt maken is kennis van PHP, HTML, CSS en MySQL een voordeel.
