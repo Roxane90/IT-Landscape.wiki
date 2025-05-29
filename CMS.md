@@ -229,12 +229,14 @@ Hierna koppelde ik ieder artikel aan een menu-item via Menus - Main Menu - New -
 
 ![image](https://github.com/user-attachments/assets/21586855-1036-46c7-aa1f-3b87242c1494)
 
-### Stap 3: creëren contactpagina
+### Stap 3: contactpagina
 
 Ik maakte ook een contactformulier aan. Hiervoor moest ik eerst een contactpersoon aanmaken via Components - Contacts - New .
 Daarna koppelde ik dit aan het menu via Menus - Main Menu - New - Type: Single contact.
 
 ![image](https://github.com/user-attachments/assets/eddbdd9b-8278-459e-83ec-d08959175214)
+
+De labels voor de in te vullen velden stonden oorspronkelijk ingesteld in het Engels. Dat heb ik aangepast naar het Nederlands via System - Languages - Overrides .
 
 ### Stap 4: opmaak 
 
@@ -248,12 +250,8 @@ In de map css creëerde ik het bestand user.css . Om te weten hoe de banner heet
 ![image](https://github.com/user-attachments/assets/b720d903-9673-49c4-9e32-1b1d319064cf)
 
 
+### Stap 5: verwijderen details artikels
 
+De pagina's zagen er ook een beetje gek uit, doordat bovenaan iedere pagina een aantal gegevens stonden over het 'artikel', die niet relevant waren. Zo stond er een categorie, publish date, hits, auteur, enzoverder. Dit verborg ik via Content - Articles - Options.
 
-
-
-7.	 Jouw cv pagina:
-8.	Beschrijf welke stappen je ondernomen hebt om jouw cv pagina te maken.
-9.	Voeg screenshots toe waarbij je de stappen aantoont.
-10.	Voeg ook een screenshot toe met het eindresultaat.
-Gebruik de correcte formattering voor alle onderdelen: Codeblokken, lijsten, links, screenshots.
+![image](https://github.com/user-attachments/assets/a80fc22c-3fba-4d9d-b7b1-409e9409c960)
