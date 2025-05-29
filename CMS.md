@@ -122,17 +122,17 @@ docker run -d --name joomladb  -v mysql-data:/var/lib/mysql --network joomla-net
 
 ![image](https://github.com/user-attachments/assets/42f21787-9b90-4ff6-8eab-c86bf2717357)
 
-7. Creëer een volume voor de Joomla data
+**7. Creëer een volume voor de Joomla data**
 
 docker volume create joomla-data
 ![image](https://github.com/user-attachments/assets/42807da7-be54-4756-9729-d1442882a32e)
 
 
-8. Deploy Joomla (vervang password door jouw wachtwoord)
+**8. Deploy Joomla (vervang password door jouw wachtwoord)**
 
 docker run -d --name joomla -p 80:80 -v joomla-data:/var/www/html --network joomla-network -e JOOMLA_DB_HOST=joomladb -e JOOMLA_DB_USER=joomla -e JOOMLA_DB_PASSWORD=password joomla
 
-9. Vervolledig in de browser
+**9. Vervolledig in de browser**
 
 Ga naar [http://SERVER:PORT], waar SERVER het IP adres of domein is van de host server en PORT de externe port die je eerder toewees, bijvoorbeeld 80. Dit kan er bijvoorbeeld uitzien als http://localhost:80.
 
@@ -155,22 +155,22 @@ Om van start te gaan heb je
 * Docker
 * en Docker Compose nodig. 
 
-1. Ga naar hub.docker.com/_joomla en scroll naar beneden naar 'via docker compose'. Kopieer de code die daar staat voor de compose.yaml file voor joomla
+**1. Ga naar hub.docker.com/_joomla en scroll naar beneden naar 'via docker compose'. Kopieer de code die daar staat voor de compose.yaml file voor joomla**
 ![image](https://github.com/user-attachments/assets/1504b342-15f0-4e63-9cee-adab2610d8bf)
 
-2. Ga in je verkenner naar de map waar je de website wilt aanmaken. Open hier de terminal en geef het commando 'code .' in. Hiermee open je de juiste map in Visual Studio Code.
+**2. Ga in je verkenner naar de map waar je de website wilt aanmaken. Open hier de terminal en geef het commando 'code .' in. Hiermee open je de juiste map in Visual Studio Code.**
 ![image](https://github.com/user-attachments/assets/1ca756a2-ca6e-4cb9-8aa6-ee06d23094d5)
 
-3. Maak een bestand 'compose.yaml' aan en kopieer de code.
+**3. Maak een bestand 'compose.yaml' aan en plak de code die je kopieerde hierin.**
 ![image](https://github.com/user-attachments/assets/c9c0b6c3-7fa8-4fc0-8caa-a612dcdd595f)
 
-4. In de terminal zet je nu het commando 'docker compose up --detach'. 
+**4. In de terminal zet je nu het commando 'docker compose up --detach'. **
 ![image](https://github.com/user-attachments/assets/232e67d9-ed6d-45ae-a699-af4c55609c1b)
 
-5. Surf naar localhost:8080 om je website te zien.
+**5. Surf naar localhost:8080 om je website te zien.**
 ![image](https://github.com/user-attachments/assets/9e6af8ce-3d94-4900-9f41-b2efb66998dc)
 
-6. Surf naar localhost:8080/administrator om je in te loggen als beheerder.
+**6. Surf naar localhost:8080/administrator om je in te loggen als beheerder.**
 ![image](https://github.com/user-attachments/assets/a1a3e890-ebe8-427f-a89a-751b302f4199)
 ![image](https://github.com/user-attachments/assets/0c5adaac-9769-43f4-8f45-06a5b429337f)
 
@@ -182,7 +182,10 @@ Nu kan je beginnen bouwen!
 ![image](https://github.com/user-attachments/assets/a08409f9-1b04-4804-a265-5e6a3a7039f7)
 
 
+
 ## Mijn CV pagina
+
+### Screenshots eindresultaat
 
 ### Startpagina (Over mij)
 ![image](https://github.com/user-attachments/assets/652b1092-67dd-41c6-ab66-1f479a964e6a)
@@ -198,6 +201,13 @@ Nu kan je beginnen bouwen!
 
 ### Contact
 ![image](https://github.com/user-attachments/assets/5e324719-466b-4cb2-83a2-c62d11e6c82a)
+
+
+### Stap 1: aanmaken pagina's
+
+Ik gebruikte mijn CV om de website te structureren, die bestaat uit vier delen: over mij, vaardigheden, werkervaring en diploma's. Per deel maakte ik een artikel aan. Dit deed ik via Content - Articles - New
+
+![image](https://github.com/user-attachments/assets/89ce54b5-cf67-407a-88c9-8ecbb5590e0d)
 
 
 
