@@ -61,6 +61,7 @@ Plugins zijn dan weer uitbreidingen die een bepaalde functionaliteit toevoegen d
 CMS'en gebruiken templates om je website snel en eenvoudig op te maken. Er bestaan gratis en betalende versies, die je in meer of mindere mate kan aanpassen. 
 
 Een paar veelgebruikte gratis templates zijn Helix Ultimate en JA Purity. 
+
 ![image](https://github.com/user-attachments/assets/5379980d-dee5-4574-acbf-30015268c546)
 Bron: https://ltheme.com/project/lt-stable-onepage-free-responsive-one-page-business-professional-joomla-template/ op 02/04/2025
 
@@ -125,6 +126,7 @@ docker run -d --name joomladb  -v mysql-data:/var/lib/mysql --network joomla-net
 **7. Creëer een volume voor de Joomla data**
 
 docker volume create joomla-data
+
 ![image](https://github.com/user-attachments/assets/42807da7-be54-4756-9729-d1442882a32e)
 
 
@@ -156,29 +158,36 @@ Om van start te gaan heb je
 * en Docker Compose nodig. 
 
 **1. Ga naar hub.docker.com/_joomla en scroll naar beneden naar 'via docker compose'. Kopieer de code die daar staat voor de compose.yaml file voor joomla**
+
 ![image](https://github.com/user-attachments/assets/1504b342-15f0-4e63-9cee-adab2610d8bf)
 
 **2. Ga in je verkenner naar de map waar je de website wilt aanmaken. Open hier de terminal en geef het commando 'code .' in. Hiermee open je de juiste map in Visual Studio Code.**
+
 ![image](https://github.com/user-attachments/assets/1ca756a2-ca6e-4cb9-8aa6-ee06d23094d5)
 
 **3. Maak een bestand 'compose.yaml' aan en plak de code die je kopieerde hierin.**
+
 ![image](https://github.com/user-attachments/assets/c9c0b6c3-7fa8-4fc0-8caa-a612dcdd595f)
 
 **4. In de terminal zet je nu het commando 'docker compose up --detach'. **
 ![image](https://github.com/user-attachments/assets/232e67d9-ed6d-45ae-a699-af4c55609c1b)
 
 **5. Surf naar localhost:8080 om je website te zien.**
+
 ![image](https://github.com/user-attachments/assets/9e6af8ce-3d94-4900-9f41-b2efb66998dc)
 
 **6. Surf naar localhost:8080/administrator om je in te loggen als beheerder.**
+
 ![image](https://github.com/user-attachments/assets/a1a3e890-ebe8-427f-a89a-751b302f4199)
 ![image](https://github.com/user-attachments/assets/0c5adaac-9769-43f4-8f45-06a5b429337f)
 
 
  De administrator username en admin password vind je in het compose.yaml bestand. Dat is standaard joomla en joomla@secured. Verander dit eens je ingelogd bent.
+
 ![image](https://github.com/user-attachments/assets/2d084872-6d53-452e-8b5d-bfbb5457d6dd)
 
 Nu kan je beginnen bouwen!
+
 ![image](https://github.com/user-attachments/assets/a08409f9-1b04-4804-a265-5e6a3a7039f7)
 
 
@@ -187,19 +196,24 @@ Nu kan je beginnen bouwen!
 
 ### Screenshots eindresultaat
 
-### Startpagina (Over mij)
+**Startpagina (Over mij)**
+
 ![image](https://github.com/user-attachments/assets/652b1092-67dd-41c6-ab66-1f479a964e6a)
 
-### Vaardigheden
+**Vaardigheden**
+
 ![image](https://github.com/user-attachments/assets/61cd10a7-ae36-4acd-ad9b-fa50d3bf92b4)
 
-### Werkervaring
+**Werkervaring**
+
 ![image](https://github.com/user-attachments/assets/c12ddc32-293f-47b7-a998-1952743b66a3)
 
-### Diploma's
+**Diploma's**
+
 ![image](https://github.com/user-attachments/assets/100ceade-830b-449e-acfe-ae9fd3663c71)
 
-### Contact
+**Contact**
+
 ![image](https://github.com/user-attachments/assets/5e324719-466b-4cb2-83a2-c62d11e6c82a)
 
 
@@ -208,6 +222,31 @@ Nu kan je beginnen bouwen!
 Ik gebruikte mijn CV om de website te structureren, die bestaat uit vier delen: over mij, vaardigheden, werkervaring en diploma's. Per deel maakte ik een artikel aan. Dit deed ik via Content - Articles - New
 
 ![image](https://github.com/user-attachments/assets/89ce54b5-cf67-407a-88c9-8ecbb5590e0d)
+
+### Stap 2: creëren menu
+
+Hierna koppelde ik ieder artikel aan een menu-item via Menus - Main Menu - New - Type: Single Article
+
+![image](https://github.com/user-attachments/assets/21586855-1036-46c7-aa1f-3b87242c1494)
+
+### Stap 3: creëren contactpagina
+
+Ik maakte ook een contactformulier aan. Hiervoor moest ik eerst een contactpersoon aanmaken via Components - Contacts - New .
+Daarna koppelde ik dit aan het menu via Menus - Main Menu - New - Type: Single contact.
+
+![image](https://github.com/user-attachments/assets/eddbdd9b-8278-459e-83ec-d08959175214)
+
+### Stap 4: opmaak 
+
+1. Ik wou ten eerste graag de Cassiopeia header verwijderen. Hiervoor ging ik naar System - Site Templates - Cassiopeia - Editor tab .
+In de map css creëerde ik het bestand user.css . Om te weten hoe de banner heette (dit bleek de klasse site-title te zijn) gebruikte ik 'inspect' in mijn browser. Ik zette display op none.
+
+2. Hiernaast had ik ook het probleem dat mijn foto op de contactpagina veel te groot was. Die grootte pastte ik ook aan. Ik centreerde de foto ook en maakte de hoeken afgerond.
+
+3. Tot slot wou ik ook de kleuren aanpassen, die waren vooral zichtbaar in de knoppen.
+
+![image](https://github.com/user-attachments/assets/b720d903-9673-49c4-9e32-1b1d319064cf)
+
 
 
 
