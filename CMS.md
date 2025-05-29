@@ -68,11 +68,18 @@ Bron: https://ltheme.com/project/lt-stable-onepage-free-responsive-one-page-busi
 Bron: https://www.joomlart.com/joomla/templates/ja-purity-iv op 02/04/2025
 
 
-# Opstartinstructies met Docker
+##  Opstartinstructies met Docker
 
 Er zijn twee manieren om een Joomla website te starten met Docker: met of zonder Docker Compose. Met Docker Compose gaat het gemakkelijker, maar ik overloop hier beide opties.
 
-## Opstartinstructies Docker zonder Docker Compose
+Bij problemen kan je 
+* De officiële Joomla documentatie raadplegen op https://docs.joomla.org .
+* Je vraag stellen aan de Joomla community op https://forum.joomla.org .
+* Het officiële Joomla! kanaal op Youtube bezoeken, of een van de vele andere tutorials op dit platform uitproberen.
+* Je kan natuurlijk ook altijd een kijkje nemen op Stack Overflow: https://stackoverflow.com/questions/tagged/joomla of daar zelf je vraag stellen.
+* Er is ook een Joomla Docker Hub: https://hub.docker.com/_/joomla .
+
+### Optie 1: Opstartinstructies zonder Docker Compose
 
 Om van start te gaan heb je 
 * een lopende instantie van Ubuntu Server
@@ -140,7 +147,7 @@ Nu komt de web-based installer, waarmee je de installatie kan afronden. Je kiest
 ![image](https://github.com/user-attachments/assets/d6d4fb4a-28b5-48fc-a839-dde229eed050)
 
 
-## Opstartinstructies Docker met Docker Compose
+### Optie 2: Opstartinstructies met Docker Compose
 
 Deze manier zou ik aanraden: je kan hierbij een heleboel stappen overslaan.
 
@@ -175,7 +182,27 @@ Nu kan je beginnen bouwen!
 ![image](https://github.com/user-attachments/assets/a08409f9-1b04-4804-a265-5e6a3a7039f7)
 
 
-6.	Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
+## Mijn CV pagina
+
+### Startpagina (Over mij)
+![image](https://github.com/user-attachments/assets/652b1092-67dd-41c6-ab66-1f479a964e6a)
+
+### Vaardigheden
+![image](https://github.com/user-attachments/assets/61cd10a7-ae36-4acd-ad9b-fa50d3bf92b4)
+
+### Werkervaring
+![image](https://github.com/user-attachments/assets/c12ddc32-293f-47b7-a998-1952743b66a3)
+
+### Diploma's
+![image](https://github.com/user-attachments/assets/100ceade-830b-449e-acfe-ae9fd3663c71)
+
+### Contact
+![image](https://github.com/user-attachments/assets/5e324719-466b-4cb2-83a2-c62d11e6c82a)
+
+
+
+
+
 7.	 Jouw cv pagina:
 8.	Beschrijf welke stappen je ondernomen hebt om jouw cv pagina te maken.
 9.	Voeg screenshots toe waarbij je de stappen aantoont.
