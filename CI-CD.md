@@ -9,7 +9,7 @@ CI/CD staat voor:
 
 ---
 
-### 🎯 Waarop is CI/CD een antwoord?
+### Waarop is CI/CD een antwoord?
 
 In klassieke softwareprojecten kwamen ontwikkelteams vaak dezelfde problemen tegen:
 
@@ -62,6 +62,27 @@ CI/CD zorgt voor betrouwbaardere software en een soepelere workflow — essentie
 Ik heb een eenvoudige Node.js applicatie gebruikt (zie [Docker Get Started Guide](https://docs.docker.com/get-started/02_our_app/)).
 
 De code staat op GitHub, inclusief een Dockerfile en een GitHub Actions workflow.
+
+### Stap 1: maak de mappen en bestanden aan
+
+Open een terminal, maak de map aan, ga in die map staan en open Visual Studio Code met 
+mkdir itl-app
+cd itl-app
+code .
+
+![image](https://github.com/user-attachments/assets/ad690df7-6f8b-4383-8060-17edd02eb997)
+
+
+Maak hierin drie bestanden aan:
+* package.json
+* server.js
+* Dockerfile
+
+![image](https://github.com/user-attachments/assets/d224186e-bf8c-4f4c-9204-da0f6ba1fed7)
+
+### Stap 2: zet het project op GitHub
+
+
 
 ### 📁 Repository structuur
 
@@ -117,13 +138,7 @@ Elke wijziging in de repository triggert automatisch een nieuwe build en publish
 
 
 
-## 🖼️ **Stap 2: Voeg screenshots toe**
 
-1. Maak screenshots van:
-   - De geslaagde GitHub Action run.
-   - De Docker image in het “Packages” tabblad van jouw repo.
-2. Upload die naar de Wiki door te slepen of via de afbeeldingsknop (📷).
-3. Voeg ze op de juiste plaats in zoals hierboven beschreven.
 
 
 
