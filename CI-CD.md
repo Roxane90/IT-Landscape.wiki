@@ -1,4 +1,4 @@
-# Wat is CI/CD?
+##  Wat is CI/CD?
 
 **CI/CD** is een verzamelnaam voor moderne technieken die softwareontwikkeling sneller, betrouwbaarder en meer geautomatiseerd maken.
 
