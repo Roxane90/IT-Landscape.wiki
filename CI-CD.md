@@ -126,6 +126,7 @@ git push
 
 ### Stap 5: Controleer op GitHub in het tabblad 'Actions' of de action werd uitgevoerd
 
+![image](https://github.com/user-attachments/assets/fe4a01f1-bb3f-42ef-ac42-0da2293fa26b)
 
 
 
