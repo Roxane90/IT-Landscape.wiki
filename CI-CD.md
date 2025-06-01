@@ -82,6 +82,56 @@ Maak hierin drie bestanden aan:
 
 ### Stap 2: zet het project op GitHub
 
+* Log je in op github.com en maak een nieuwe repository aan, bijvoorbeeld 'IT-Landscape'.
+* Initialiseer git in de terminal met de volgende code (aangepast aan jouw gebruikersnaam en repositorynaam: 
+git init
+git remote add origin https://github.com/Roxane90/IT-Landscape.git
+git add .
+git commit -m "Eerste commit"
+git push -u origin master
+
+![image](https://github.com/user-attachments/assets/abc41611-98cf-45d3-a938-0427e33c62c6)
+
+### Stap 3: Voeg GitHub Action toe
+
+GitHub Actions gaat in je repository zoeken naar een specifieke folderstructuur:
+.your-project/
+├── .github/
+│   └── workflows/
+│       └── docker-publish.yml
+
+
+De volgende stap is om deze structuur lokaal toe te voegen, in de terminal of bijvoorbeeld in Visual Studio Code. Wanneer je hierna wijzigingen pusht naar GitHub, weet GitHub dat het een workflow moet uitvoeren.
+
+* Maak de map aan met 'mkdir -p .github/workflows'
+
+![image](https://github.com/user-attachments/assets/d8fab436-f98a-4da0-af2a-3ec38c6038c0)
+
+* Maak in die map een bestand aan en voeg hier de correcte YAML-inhoud aan toe.
+
+![image](https://github.com/user-attachments/assets/31942e6a-914b-4641-89d8-0cd49b5f8e45)
+
+Dus, elke keer dat je iets pusht naar de master branch, gaat GitHub automatisch deze actie (docker-publish.yml) uitvoeren
+
+
+### Stap 4: alles committen en pushen
+
+Met de volgende code in de terminal:
+
+git add .github/workflows/docker-publish.yml
+git commit -m "GitHub Action toegevoegd voor CI/CD"
+git push
+
+![image](https://github.com/user-attachments/assets/754ac021-ec1b-42f7-bbf6-6c73b77282fa)
+
+### Stap 5: Controleer op GitHub in het tabblad 'Actions' of de action werd uitgevoerd
+
+
+
+
+
+
+
 
 
 ### 📁 Repository structuur
