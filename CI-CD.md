@@ -126,7 +126,12 @@ git push
 
 ### Stap 5: Controleer op GitHub in het tabblad 'Actions' of de action werd uitgevoerd
 
-![image](https://github.com/user-attachments/assets/fe4a01f1-bb3f-42ef-ac42-0da2293fa26b)
+![image](https://github.com/user-attachments/assets/c74e7515-f422-491d-aa96-27b7d94852cd)
+
+Tip: pas je repository instellingen aan onder Settings - Actions - General - Workflow permissions en zorg dat Read and write permissions aanstaat.
+
+![image](https://github.com/user-attachments/assets/7bb98beb-114d-41c7-8bac-02479eaeaebd)
+
 
 
 
